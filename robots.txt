@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://extra750.com/sitemap.xml
